@@ -1,6 +1,7 @@
 
 # Raw datasets
 data/raw/
+Data/processed
 
 # Python
 __pycache__/
@@ -15,3 +16,6 @@ venv/
 
 # OS
 .DS_Store
+# Anaconda application files
+Anaconda Projects/
+project_filebrowser.db
